@@ -1,0 +1,301 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+.comone-button{
+    background-color: darkorange;
+    padding: 10px 20px;
+border-radius: 5px;
+font-weight: bold;
+font-size: 22px;
+color: white;
+border: none;
+cursor: pointer;
+
+}
+.outline-button{
+    background-color: white;
+    padding: 10px 20px;
+border-radius: 5px;
+font-weight: bold;
+font-size: 22px;
+color: darkorange;
+border: 1px solid darkorange;
+cursor: pointer;
+}
+    .container{
+max-width: 1200px;
+margin: auto;
+    }
+
+
+nav{
+   
+    display: flex;
+    justify-content: space-between;
+   
+    padding: 12px 0;
+}
+.logo {
+    font-weight: bold;
+    font-size: 32px;
+
+}
+.logo-r{
+    color: darkorange;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+ul li{
+    text-decoration: none;
+}
+.hero-parent-root{
+background-color: rgb(252, 226, 207);
+}
+.hero-parent{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 39px;
+    margin-bottom: 12px;
+}
+.hero-left-p-1{
+    font-size: 29px;
+    font-weight: 600px;
+}
+.hero-left-btn-parent{
+    margin-top: 12px;
+}
+/* /* about us  */
+
+.about-parent{
+background-color: rgb(252, 226, 207);
+margin: 70px auto;
+border-radius: 10px;
+padding: 80px;
+text-align: center;
+}
+.about-parent p{
+    margin: 10px 0;
+}
+.about-box-parent{
+   display: flex;
+   justify-content: space-between;
+   gap: 8px;
+}
+.about-box-parent .box{
+
+    background-color:  rgb(250, 186, 144);
+    padding: 5px;
+    border-radius: 5px;
+}
+/* What i do */
+.what-i-do-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+.what-i-do-card-container{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.what-i-do-card-container .what-i-do-card{
+border: 2px solid darkorange;
+padding: 8px;
+border-radius: 10px;
+text-align: left;
+}
+.what-i-do-card-container .what-i-do-card h2{
+    margin: 10px 0;
+}
+.what-i-do-card-container .what-i-do-card p{
+    color: #757575;
+    font-size: 15px;
+
+}
+/* amazing works section */
+.my-amazing-parent{
+    text-align: center;
+}
+
+.gallery {
+  margin-top: 20px ;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    grid-template-areas: 
+    "one two three"
+    "four two six"
+    "four five six"
+    ;
+    }
+.gallery img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.box-1{
+grid-area: one;
+}
+.box-2{
+grid-area: two;
+}
+.box-3{
+    grid-area: three;
+}
+.box-4{
+    grid-area: four;
+}
+.box-5{
+    grid-area: five;
+}
+.box-6{
+    grid-area: six;
+}
+
+/* footer */
+
+/* footer{
+    text-align: center;
+    padding-top: 100px;
+    display: grid;
+   grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    background-color: rgb(252, 226, 207);
+    padding: 20px;
+    border-radius: 10px;
+}
+footer form{
+padding: 20px;
+
+}
+footer form input,footer form textarea {
+    outline: none;
+    border: none;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+}
+ */
+
+/* Footer */
+footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    align-items: center;
+    padding: 80px;
+    background: #FFF8F3;
+    border-radius: 15px;
+    margin-top: 100px;
+}
+
+/* Headings */
+footer h2 {
+    font-size: 36px;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+footer p {
+    color: #757575;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Social Icons */
+footer img {
+    width: 40px;
+    height: 40px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+footer img:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Form */
+footer form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Inputs & Textarea */
+footer input,
+footer textarea {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+footer textarea {
+    resize: none;
+    min-height: 150px;
+}
+
+footer input:focus,
+footer textarea:focus {
+    border-color: #FD6E0A;
+    box-shadow: 0 0 10px rgba(253, 110, 10, 0.2);
+}
+
+/* Button */
+.comone-button {
+    background: #FD6E0A;
+    color: white;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    width: fit-content;
+}
+
+.comone-button:hover {
+    background: #e45d00;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(253, 110, 10, 0.3);
+} 
+@media (max-width: 768px) {
+    footer {
+        grid-template-columns: 1fr;
+        padding: 40px 25px;
+        gap: 40px;
+    }
+
+    footer h2 {
+        font-size: 28px;
+    }
+
+    .comone-button {
+        width: 100%;
+    }
+}
